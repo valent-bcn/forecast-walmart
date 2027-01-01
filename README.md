@@ -4,6 +4,9 @@ An interactive app for studying demand forecasting on real Walmart sales (M5 dat
 Compare ten forecasting methods, see how the choice of error measure changes the winner,
 and test six ways to set a minimum stock.
 
+**[Open the live app](https://walmart-forecast-lab.streamlit.app)**: nothing to install. If it is asleep,
+click "Yes, get this app back up!" and wait about a minute.
+
 ![Forecasts for the whole store compared with actual sales](docs/forecast.png)
 
 ## What it shows
@@ -23,7 +26,7 @@ the service target is the chance of not running out per order, not the share of 
 
 ![Six minimum stock rules compared](docs/stock.png)
 
-## Open the app
+## Run it on your computer
 
 You need [Git](https://git-scm.com/downloads) and [Python](https://www.python.org/downloads/)
 3.9 to 3.14. You do not need to download the sales data: the calculated results are included.
